@@ -1,0 +1,56 @@
+body{
+    margin:0;
+    padding: 0;
+    background-image: url('../assets/background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    
+}
+.profile-box{
+    background-color: #ff574a;
+    color: #fff;
+    border-radius: 20px;
+    text-align: center;
+    padding: 40px 90px;
+    max-width: 350px;
+    width:90%;
+    position:relative;
+    overflow: hidden;
+    margin-top: 80px;
+}
+.profile-pic{
+    border-radius: 50%;
+    width: 150px;
+    padding:6px;
+}
+.menu-icon,.setting-icon{
+    width:25px;
+    font-size: 24px;
+    position: absolute;
+    columns: #fff;
+    z-index: 10;
+}
+.menu-icon{
+    top:20px;
+    left: 20px;
+}
+.setting-icon{
+    top: 20px;
+    right: 20px;
+}
+.social-media{
+    display: flex;
+    justify-content: center;
+    color:#fff;
+    gap:30px;
+}
+.social-media a:hover{
+    cursor: pointer;
+}
+.social-media img{
+    width: 20px;
+}
